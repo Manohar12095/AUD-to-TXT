@@ -1,0 +1,6 @@
+streamlit
+streamlit-webrtc
+SpeechRecognition
+pydub
+av
+numpy
